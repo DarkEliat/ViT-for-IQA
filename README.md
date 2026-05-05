@@ -70,17 +70,17 @@ The model architecture consists of:
 
 ```mermaid
 graph TD
-    Ref[Reference Image] --> ViT_Shared[ViT Backbone\n(Shared Weights)]
+    Ref[Reference Image] --> ViT_Shared["ViT Backbone<br/>(Shared Weights)"]
     Dist[Distorted Image] --> ViT_Shared
     
     ViT_Shared -->|768-d| EmbRef[Reference Embedding]
     ViT_Shared -->|768-d| EmbDist[Distorted Embedding]
     
-    EmbRef --> Concat[Concatenation\n(1536-d)]
+    EmbRef --> Concat["Concatenation<br/>(1536-d)"]
     EmbDist --> Concat
     
-    Concat --> Head[Regression Head\nFC 1536 -> 512 -> 1]
-    Head --> Score[Quality Score\nRange 0-1]
+    Concat --> Head["Regression Head<br/>FC 1536 -> 512 -> 1"]
+    Head --> Score["Quality Score<br/>Range 0-1"]
 ```
 
 ---
