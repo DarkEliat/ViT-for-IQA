@@ -1,6 +1,6 @@
 [project]
 name = "vit-for-iqa"
-version = "0.1.0"
+version = "0.1.4"
 description = "Vision Transformer for Full-Reference Image Quality Assessment"
 authors = [
     {name = "Jan Kostka (aka DarkEliat)", email = "jan.kostka0606@gmail.com"}
@@ -43,7 +43,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "vit-for-iqa"
-version = "0.1.0"
+version = "0.1.4"
 description = "Vision Transformer for Full-Reference Image Quality Assessment"
 authors = ["Jan Kostka (aka DarkEliat)"]
 package-mode = false
